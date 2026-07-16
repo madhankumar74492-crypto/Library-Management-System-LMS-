@@ -193,16 +193,3 @@ gcc *.c -o library
 
 ---
 
-## Author
-
-**Janarthanan**
-
-**Department:** Electronics and Communication Engineering
-
-**Project:** Library Management System using C Programming
-
----
-
-## License
-
-This project is created for educational and learning purposes. Feel free to use and modify it for academic projects.
